@@ -1,0 +1,1 @@
+# IAM policies for lambda and MCP server
